@@ -1,0 +1,34 @@
+detector_node:
+  ros__parameters:
+    score_threshold: 0.4
+    nms_threshold: 0.45
+
+follower_node:
+  ros__parameters:
+    # Camera (see models/waffle_pi_follower/model.sdf)
+    # 416 x 312 fits the detector input and stays below the 512 KB shared
+    # memory limit of Fast DDS. Bigger images arrive late or get lost on a busy computer.
+    image_width: 416
+    image_height: 312
+    camera_tilt: 0.33            # rad, upwards
+    horizontal_fov: 1.085595     # rad
+    person_height: 1.7           # m, used to estimate the distance
+
+    # Following
+    follow_distance: 2.2         # m
+    linear_gain: 0.6
+    angular_gain: 1.2
+    max_linear: 0.26             # m/s, Waffle Pi limit
+    max_reverse: 0.2             # m/s, when the person comes closer
+    max_angular: 0.9             # rad/s
+
+    # Searching
+    lost_after: 1.5              # s without a detection
+    search_speed: 0.5            # rad/s
+
+    # Safety (LiDAR)
+    slow_distance: 0.8           # m, start to steer around obstacles
+    stop_distance: 0.35          # m, never drive closer
+
+    run_time: 120.0              # s, 0 = run until Ctrl+C
+    results_file: follow_results.csv

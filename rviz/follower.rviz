@@ -1,0 +1,36 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Splitter Ratio: 0.5
+Visualization Manager:
+  Class: ""
+  Displays:
+    - {Class: rviz_default_plugins/Grid, Name: Grid, Enabled: true, Value: true, Cell Size: 1, Plane Cell Count: 14, Color: 200; 200; 200, Reference Frame: odom}
+    - {Class: rviz_default_plugins/RobotModel, Name: Robot, Enabled: true, Value: true, Description Source: Topic, Description Topic: {Value: /robot_description, Depth: 1, Durability Policy: Transient Local, History Policy: Keep Last, Reliability Policy: Reliable}}
+    - {Class: rviz_default_plugins/LaserScan, Name: Laser scan, Enabled: true, Value: true, Style: Flat Squares, Size (m): 0.06, Color Transformer: FlatColor, Color: 230; 30; 30, Topic: {Value: /scan, Depth: 5, Durability Policy: Volatile, History Policy: Keep Last, Reliability Policy: Best Effort}}
+    - {Class: rviz_default_plugins/Marker, Name: Person, Enabled: true, Value: true, Topic: {Value: /person_marker, Depth: 5, Durability Policy: Volatile, History Policy: Keep Last, Reliability Policy: Reliable}}
+    - {Class: rviz_default_plugins/Path, Name: Travelled path, Enabled: true, Value: true, Line Style: Billboards, Line Width: 0.05, Color: 150; 60; 200, Topic: {Value: /travelled_path, Depth: 1, Durability Policy: Volatile, History Policy: Keep Last, Reliability Policy: Reliable}}
+    - {Class: rviz_default_plugins/Image, Name: Robot camera, Enabled: true, Value: true, Topic: {Value: /person_image, Depth: 5, Durability Policy: Volatile, History Policy: Keep Last, Reliability Policy: Best Effort}}
+  Enabled: true
+  Global Options:
+    Background Color: 245; 245; 245
+    Fixed Frame: odom
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Angle: 0
+      Scale: 46
+      Target Frame: <Fixed Frame>
+      X: 0
+      Y: 0
+Window Geometry:
+  Height: 950
+  Width: 960
+  X: 960
+  Y: 0
