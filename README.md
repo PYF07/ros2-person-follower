@@ -12,11 +12,11 @@ It builds on two earlier projects: [face tracking](https://github.com/PYF07/face
 
 ## Screenshots
 
-Searching for a person:
+The robot turns until a person comes into view:
 
 ![Searching](media/searching.png)
 
-Following at a safe distance:
+Following at a safe distance. The map view shows only what the LiDAR sees at this moment, the robot does not build a map:
 
 ![Following](media/following.png)
 
